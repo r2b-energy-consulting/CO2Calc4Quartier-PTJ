@@ -1,4 +1,6 @@
+
 import os
+import pandas as pd
 
 # Einstellungen
 years = [2019,2020,2021,2022] 
